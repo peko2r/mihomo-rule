@@ -19,10 +19,7 @@ payload:
 #纸片人
   - DOMAIN,v2.embyplus.org
 #cc公益
-  - DOMAIN,cc.coemn.com
-  - DOMAIN,cc.embycc.link
-  - DOMAIN,lt1.carryz.net
-  - IP-CIDR,146.56.174.58/32
+  - DOMAIN,ccemby.eu.org
 #Pilipili
   - DOMAIN,emby.pilipiliultra.com
   - DOMAIN,streamer-cf.pilipiliultra.com
