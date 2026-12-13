@@ -2,6 +2,7 @@ payload:
   - DOMAIN,proxy.888005.xyz
   - DOMAIN,proxy.incolumitas.com
   - DOMAIN,ping0.cc
+  - DOMAIN,ping.ldstatic.com
   - DOMAIN,proxydetect.live
   - DOMAIN,ipv4.ping0.cc
   - DOMAIN-KEYWORD,ipdata.co
